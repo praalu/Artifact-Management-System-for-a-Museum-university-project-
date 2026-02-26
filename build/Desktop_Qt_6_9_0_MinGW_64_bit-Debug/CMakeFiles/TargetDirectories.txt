@@ -1,0 +1,8 @@
+C:/Users/RalucaP/Desktop/yyy/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/ArchaeologicalArtifactsInventory.dir
+C:/Users/RalucaP/Desktop/yyy/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/ArtifactTests.dir
+C:/Users/RalucaP/Desktop/yyy/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/RalucaP/Desktop/yyy/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/RalucaP/Desktop/yyy/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/ArchaeologicalArtifactsInventory_autogen_timestamp_deps.dir
+C:/Users/RalucaP/Desktop/yyy/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/ArchaeologicalArtifactsInventory_autogen.dir
+C:/Users/RalucaP/Desktop/yyy/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/ArtifactTests_autogen_timestamp_deps.dir
+C:/Users/RalucaP/Desktop/yyy/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/ArtifactTests_autogen.dir
